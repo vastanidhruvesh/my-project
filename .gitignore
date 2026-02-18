@@ -1,0 +1,47 @@
+# ========================
+# Common
+# ========================
+node_modules/
+*.log
+logs
+.DS_Store
+.env
+.env.*
+*.local
+
+# ========================
+# Backend
+# ========================
+backend/node_modules/
+backend/dist/
+backend/build/
+backend/uploads/
+backend/.env
+
+# ========================
+# Frontend
+# ========================
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+frontend/.env
+
+# ========================
+# Admin Panel
+# ========================
+admin/node_modules/
+admin/dist/
+admin/build/
+admin/.env
+
+# ========================
+# Editor & System
+# ========================
+.vscode/*
+!.vscode/extensions.json
+.idea
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
